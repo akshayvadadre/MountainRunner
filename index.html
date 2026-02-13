@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mountain Night Runner</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background: #000;
+        }
+
+        #ui {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: #0f0;
+            font-family: 'Courier New', monospace;
+            font-size: 24px;
+            z-index: 10;
+        }
+
+        #game-over {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: red;
+            font-size: 48px;
+            font-family: 'Courier New', monospace;
+            display: none;
+            text-align: center;
+            z-index: 20;
+        }
+
+        canvas {
+            width: 100vw !important;
+            height: 100vh !important;
+            image-rendering: pixelated;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="ui">DISTANCE: <span id="score">0</span>m</div>
+    <div id="game-over">CRASHED<br><span style="font-size:20px; color:white;">Press F5 to Restart</span></div>
+    <script
+        type="importmap"> { "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } } </script>
+    <script type="module" src="game.js"></script>
+</body>
+
+</html>
